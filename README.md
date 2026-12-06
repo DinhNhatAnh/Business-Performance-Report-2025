@@ -166,12 +166,14 @@ The Power BI report contains six pages:
 - The shortage-reason analysis is based on a small modeled shortage sample (**93 units**), so related conclusions should be interpreted cautiously.
 - The incremental impacts in the recommendation section are scenario estimates, not guaranteed outcomes.
 
-## Project Files
+## Preview Dashboard
 
-Place the following files in the repository root to use these links:
-
-- [Power BI Dashboard (PDF)](Dashboard.pdf)
-- [Project Presentation (PPTX)](Portfolio_Retail_Sales_Operations_Analysis.pptx)
+![Overview](Pictures/Overview.png)
+![Sales](Pictures/Sales.png)
+![Customer](Pictures/Customer.png)
+![Product](Pictures/Product.png)
+![Finance](Pictures/Finance.png)
+![Operation](Pictures/Operation.png)
 
 ---
 
